@@ -41,7 +41,7 @@ if __name__ == "__main__":
 
     def show(query):
         results = search(query, args.k, args.min_semester)
-        print(f'\n🔎 "{query}"\n')
+        print(f'\n"{query}"\n')
         for code, title, semester, distance in results:
             print(f"  {1 - distance:.2f}  [{semester}ο εξ.]  {code:<7} {title}")
         print()

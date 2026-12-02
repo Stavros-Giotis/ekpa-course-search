@@ -6,7 +6,11 @@ Ask in natural language, in Greek or English, and get the most relevant courses 
 
 ```
 $ python search.py "neural networks and deep learning"
-PASTE YOUR REAL OUTPUT HERE
+  0.69  [7ο εξ.]  ΕΠ22στ  Ειδικά Θέματα Επικοινωνιών και Επεξεργασίας Σήματος: Βαθιά Μάθηση
+  0.58  [8ο εξ.]  ΘΠ23    Υπολογιστική Θεωρία Μηχανικής Μάθησης
+  0.57  [6ο εξ.]  ΘΠ16β   Αλγόριθμοι-Θεμελιώσεις Μηχανικής Μάθησης
+  0.54  [6ο εξ.]  ΕΠ08    Αναγνώριση Προτύπων–Μηχανική Μάθηση
+  0.53  [8ο εξ.]  ΥΣ24    Σχεδίαση & Χρήση Περιβαλλόντων η-Μάθησης
 ```
 
 ## How it works
